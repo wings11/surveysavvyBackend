@@ -1,0 +1,33 @@
+.env
+node_modules/
+# Ignore environment variable files
+.env        
+.env.*.local
+
+# Ignore node modules
+node_modules/       
+# Ignore log files
+logs/
+*.log           
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*         
+# Ignore build output
+dist/
+build/
+# Ignore system files  
+.DS_Store
+Thumbs.db       
+
+# Ignore IDE files
+.vscode/   
+.idea/
+*.suo 
+*.ntvs*
+*.njsproj
+*.sln   
+    package-lock.json
+yarn.lock   
+.pnpm-debug.log*
+# Ignore coverage directory 
+coverage/
